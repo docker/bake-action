@@ -48,7 +48,7 @@ jobs:
         env:
           HEAD_REF: ${{ github.event.pull_request.head.ref }}
         run: |
-          if [ -n "$(git status --porcelain -- dist subaction/matrix/dist)" ]; then
+          if [ -n "$(git status --porcelain -- dist subaction/matrix/dist subaction/get-changes/dist)" ]; then
             (
               set -x
               git config user.name "github-actions[bot]"
