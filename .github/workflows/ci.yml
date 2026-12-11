@@ -40,7 +40,7 @@ env:
 
 jobs:
   bake:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       fail-fast: false
       matrix:
@@ -81,7 +81,7 @@ jobs:
           push: false # set to true when https://github.com/docker/buildx/issues/179 is fixed
 
   error-msg:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -98,7 +98,7 @@ jobs:
             *.platform=linux/amd64,linux/ppc64le,linux/s390x
 
   error-check:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -125,7 +125,7 @@ jobs:
           fi
 
   error-source:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -146,7 +146,7 @@ jobs:
           fi
 
   standalone:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -175,7 +175,7 @@ jobs:
             ./test/config.hcl
 
   remote:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -188,7 +188,7 @@ jobs:
           targets: update-docs
 
   provenance:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       fail-fast: false
       matrix:
@@ -223,7 +223,7 @@ jobs:
             *.cache-to=type=gha,scope=provenance,mode=max
 
   sbom:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     env:
       DESTDIR: /tmp/bake-build
     strategy:
@@ -287,7 +287,7 @@ jobs:
           cat sbom.spdx.json | jq
 
   set:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     services:
       registry:
         image: registry:2.8.3@sha256:a3d8aaa63ed8681a604f1dea0aa03f100d5895b6a58ace528858a7b332415373
@@ -308,7 +308,7 @@ jobs:
             *.tags=
 
   group:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     services:
       registry:
         image: registry:2.8.3@sha256:a3d8aaa63ed8681a604f1dea0aa03f100d5895b6a58ace528858a7b332415373
@@ -337,7 +337,7 @@ jobs:
             t2.tags=localhost:5000/name/app:t2
 
   docker-config-malformed:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -356,7 +356,7 @@ jobs:
             ./test/config.hcl
 
   proxy-docker-config:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     services:
       squid-proxy:
         image: ubuntu/squid:latest@sha256:6a097f68bae708cedbabd6188d68c7e2e7a38cedd05a176e1cc0ba29e3bbe029
@@ -395,7 +395,7 @@ jobs:
           targets: app-proxy
 
   proxy-buildkitd:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     services:
       squid-proxy:
         image: ubuntu/squid:latest@sha256:6a097f68bae708cedbabd6188d68c7e2e7a38cedd05a176e1cc0ba29e3bbe029
@@ -430,7 +430,7 @@ jobs:
             ./test/config.hcl
 
   git-context:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -450,7 +450,7 @@ jobs:
             ./test/config.hcl
 
   git-context-query:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -472,7 +472,7 @@ jobs:
           BUILDX_SEND_GIT_QUERY_AS_INPUT: true
 
   git-context-and-local:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -497,7 +497,7 @@ jobs:
             cwd://${{ steps.meta.outputs.bake-file }}
 
   multi-output:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     services:
       registry:
         image: registry:2.8.3@sha256:a3d8aaa63ed8681a604f1dea0aa03f100d5895b6a58ace528858a7b332415373
@@ -540,7 +540,7 @@ jobs:
           tree -nh /tmp/oci-out
 
   load-and-push:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     services:
       registry:
         image: registry:2.8.3@sha256:a3d8aaa63ed8681a604f1dea0aa03f100d5895b6a58ace528858a7b332415373
@@ -577,7 +577,7 @@ jobs:
           docker image inspect localhost:5000/name/app:latest
 
   summary-disable:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -600,7 +600,7 @@ jobs:
           DOCKER_BUILD_SUMMARY: false
 
   summary-not-supported:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -621,7 +621,7 @@ jobs:
           targets: app
 
   record-upload-disable:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -644,7 +644,7 @@ jobs:
           DOCKER_BUILD_RECORD_UPLOAD: false
 
   record-retention-days:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       fail-fast: false
       matrix:
@@ -673,7 +673,7 @@ jobs:
           DOCKER_BUILD_RECORD_RETENTION_DAYS: ${{ matrix.days }}
 
   checks:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       fail-fast: false
       matrix:
@@ -700,7 +700,7 @@ jobs:
             ./lint.hcl
 
   annotations-disabled:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -723,7 +723,7 @@ jobs:
           DOCKER_BUILD_CHECKS_ANNOTATIONS: false
 
   allow:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       fail-fast: false
       matrix:
@@ -753,7 +753,7 @@ jobs:
           targets: app-entitlements
 
   no-default-attestations:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -769,7 +769,7 @@ jobs:
           BUILDX_NO_DEFAULT_ATTESTATIONS: 1
 
   call-check:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -801,7 +801,7 @@ jobs:
           fi
 
   call-check-multi:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -832,7 +832,7 @@ jobs:
           fi
 
   call-check-nowarning:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -856,7 +856,7 @@ jobs:
           call: check
 
   attest-override:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -875,7 +875,7 @@ jobs:
           source: ./test/attest
 
   var:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
