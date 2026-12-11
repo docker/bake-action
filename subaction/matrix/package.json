@@ -20,7 +20,7 @@
     "@docker/actions-toolkit": "^0.106.0"
   },
   "devDependencies": {
-    "esbuild": "^0.28.0",
+    "esbuild": "^0.28.1",
     "generate-license-file": "^4.1.1"
   }
 }
