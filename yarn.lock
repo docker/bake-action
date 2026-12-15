@@ -12,7 +12,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@actions/artifact@npm:^6.3.1":
+"@actions/artifact@npm:6.3.1":
   version: 6.3.1
   resolution: "@actions/artifact@npm:6.3.1"
   dependencies:
@@ -34,7 +34,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@actions/cache@npm:^6.3.0":
+"@actions/cache@npm:6.3.0":
   version: 6.3.0
   resolution: "@actions/cache@npm:6.3.0"
   dependencies:
@@ -80,7 +80,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@actions/github@npm:^9.1.1":
+"@actions/github@npm:9.1.1, @actions/github@npm:^9.1.1":
   version: 9.1.1
   resolution: "@actions/github@npm:9.1.1"
   dependencies:
@@ -105,6 +105,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@actions/http-client@npm:4.0.1, @actions/http-client@npm:^4.0.1":
+  version: 4.0.1
+  resolution: "@actions/http-client@npm:4.0.1"
+  dependencies:
+    tunnel: "npm:^0.0.6"
+    undici: "npm:^6.23.0"
+  checksum: 10/4fab65bf488e15143db87ce200a9d1f6f81832adfb1cbdadc380bbe2a95c86b1f5daa0d89c029533ccea4cd2b811a84ce984dfd0d6530479b82bc9860e8be704
+  languageName: node
+  linkType: hard
+
 "@actions/http-client@npm:^3.0.2":
   version: 3.0.2
   resolution: "@actions/http-client@npm:3.0.2"
@@ -125,24 +135,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@actions/http-client@npm:^4.0.1":
-  version: 4.0.1
-  resolution: "@actions/http-client@npm:4.0.1"
-  dependencies:
-    tunnel: "npm:^0.0.6"
-    undici: "npm:^6.23.0"
-  checksum: 10/4fab65bf488e15143db87ce200a9d1f6f81832adfb1cbdadc380bbe2a95c86b1f5daa0d89c029533ccea4cd2b811a84ce984dfd0d6530479b82bc9860e8be704
-  languageName: node
-  linkType: hard
-
-"@actions/io@npm:^3.0.0, @actions/io@npm:^3.0.2":
+"@actions/io@npm:3.0.2, @actions/io@npm:^3.0.0, @actions/io@npm:^3.0.2":
   version: 3.0.2
   resolution: "@actions/io@npm:3.0.2"
   checksum: 10/ef17cb4ec0a2b640d5f4851446ad1c12bf4b2b1cf83741c5eecee4e8f50b3ca3ac9ae4084027dcaa1bf0c016d653dbc0e5fe20daedd39ee5fb6edb671f6e45b5
   languageName: node
   linkType: hard
 
-"@actions/tool-cache@npm:^4.0.0":
+"@actions/tool-cache@npm:4.0.0":
   version: 4.0.0
   resolution: "@actions/tool-cache@npm:4.0.0"
   dependencies:
@@ -433,32 +433,33 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@docker/actions-toolkit@npm:0.106.0":
-  version: 0.106.0
-  resolution: "@docker/actions-toolkit@npm:0.106.0"
+"@docker/actions-toolkit@npm:0.111.0":
+  version: 0.111.0
+  resolution: "@docker/actions-toolkit@npm:0.111.0"
   dependencies:
-    "@actions/artifact": "npm:^6.3.1"
-    "@actions/cache": "npm:^6.3.0"
-    "@actions/core": "npm:^3.0.1"
-    "@actions/exec": "npm:^3.0.0"
-    "@actions/github": "npm:^9.1.1"
-    "@actions/http-client": "npm:^4.0.1"
-    "@actions/io": "npm:^3.0.2"
-    "@actions/tool-cache": "npm:^4.0.0"
-    "@sigstore/bundle": "npm:^5.0.0"
-    "@sigstore/tuf": "npm:^5.0.0"
-    "@sigstore/verify": "npm:^4.1.2"
-    async-retry: "npm:^1.3.3"
-    csv-parse: "npm:^7.0.3"
-    gunzip-maybe: "npm:^1.4.2"
-    handlebars: "npm:^4.7.10"
-    he: "npm:^2.0.0"
-    js-yaml: "npm:^5.4.3"
-    jwt-decode: "npm:^4.0.0"
-    semver: "npm:^7.8.5"
-    tar-stream: "npm:^3.2.2"
-    tmp: "npm:^0.2.7"
-  checksum: 10/8897fc4950279cf09976c7ce0e0457ec28f99c5cf88aed7d9b72ba0e3b3016471eb3437ae374b95dab9e0a6d3e7143c5cfab45dd13f870847d4cdb0e9565ea37
+    "@actions/artifact": "npm:6.3.1"
+    "@actions/cache": "npm:6.3.0"
+    "@actions/core": "npm:3.0.1"
+    "@actions/exec": "npm:3.0.0"
+    "@actions/github": "npm:9.1.1"
+    "@actions/http-client": "npm:4.0.1"
+    "@actions/io": "npm:3.0.2"
+    "@actions/tool-cache": "npm:4.0.0"
+    "@sigstore/bundle": "npm:5.0.1"
+    "@sigstore/tuf": "npm:5.0.2"
+    "@sigstore/verify": "npm:4.1.5"
+    async-retry: "npm:1.3.3"
+    csv-parse: "npm:7.0.3"
+    csv-stringify: "npm:6.9.0"
+    gunzip-maybe: "npm:1.4.2"
+    handlebars: "npm:4.7.10"
+    he: "npm:2.0.0"
+    js-yaml: "npm:5.6.0"
+    jwt-decode: "npm:4.0.0"
+    semver: "npm:7.8.6"
+    tar-stream: "npm:3.3.0"
+    tmp: "npm:0.2.7"
+  checksum: 10/c8a8ad6e62e4844b4cdabc6d67fa37fc763d2e3d95a938dd0924c6c8bdd20193a3c5bec53cb942438c63e87799f270bf1693479479336f7f849c02888d1590a7
   languageName: node
   linkType: hard
 
@@ -1453,16 +1454,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sigstore/bundle@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "@sigstore/bundle@npm:5.0.0"
-  dependencies:
-    "@sigstore/protobuf-specs": "npm:^0.5.0"
-  checksum: 10/9d86dd7f8086832fff2a36ce84bd38a895fe951a8848963c1dddf1d0eb4d14394c94626fc53c4173f42be5ee8d7319b593ce3a77491e8b1497349c653decba90
-  languageName: node
-  linkType: hard
-
-"@sigstore/bundle@npm:^5.0.1":
+"@sigstore/bundle@npm:5.0.1, @sigstore/bundle@npm:^5.0.1":
   version: 5.0.1
   resolution: "@sigstore/bundle@npm:5.0.1"
   dependencies:
@@ -1475,20 +1467,6 @@ __metadata:
   version: 4.0.2
   resolution: "@sigstore/core@npm:4.0.2"
   checksum: 10/41d97d310ef6d3701fe3fc9677a3bcc00c189d2bf34583a7106f2d7009554a52ce366c4bd22da176cad30ddf023d4264eb5fb2206c5b7bb15e6f70cd7cbcc5ea
-  languageName: node
-  linkType: hard
-
-"@sigstore/core@npm:^4.0.1":
-  version: 4.0.1
-  resolution: "@sigstore/core@npm:4.0.1"
-  checksum: 10/2d8961554cfa7293a7a506ed950da677f707436042166848d94b5c0558dee62194df3bcbfb31648d78e00aa5f28d1813ca04cccef7fa6ed50544cfbf2feb453b
-  languageName: node
-  linkType: hard
-
-"@sigstore/protobuf-specs@npm:^0.5.0":
-  version: 0.5.0
-  resolution: "@sigstore/protobuf-specs@npm:0.5.0"
-  checksum: 10/98e84c5df1b5828e96a4c3cd39aca1ab069de53f0eaf4d0844ee50a19a15bff5707663e78eead7c27745fea3c55a37edfe5569242a1c695a146459159c104450
   languageName: node
   linkType: hard
 
@@ -1513,17 +1491,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sigstore/tuf@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "@sigstore/tuf@npm:5.0.0"
-  dependencies:
-    "@sigstore/protobuf-specs": "npm:^0.5.0"
-    tuf-js: "npm:^6.0.0"
-  checksum: 10/74723623c8383a22f755a1eca03d1c0f481d2624e8c5607422af8fe1d2847b2f478513c471693fdd37b24a7c2a17782cabef592a76431b3a54ab328716510303
-  languageName: node
-  linkType: hard
-
-"@sigstore/tuf@npm:^5.0.1":
+"@sigstore/tuf@npm:5.0.2, @sigstore/tuf@npm:^5.0.1":
   version: 5.0.2
   resolution: "@sigstore/tuf@npm:5.0.2"
   dependencies:
@@ -1533,18 +1501,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sigstore/verify@npm:^4.1.2":
-  version: 4.1.2
-  resolution: "@sigstore/verify@npm:4.1.2"
-  dependencies:
-    "@sigstore/bundle": "npm:^5.0.0"
-    "@sigstore/core": "npm:^4.0.1"
-    "@sigstore/protobuf-specs": "npm:^0.5.0"
-  checksum: 10/a888502f3623e03a47939432ecd3ee441258aafbea2b952b32b872d73b5d14c437b49aee7979538c7b7c9673c7d7951d600a4b12b8242a3402fc83ace38bad12
-  languageName: node
-  linkType: hard
-
-"@sigstore/verify@npm:^4.1.5":
+"@sigstore/verify@npm:4.1.5, @sigstore/verify@npm:^4.1.5":
   version: 4.1.5
   resolution: "@sigstore/verify@npm:4.1.5"
   dependencies:
@@ -1559,16 +1516,6 @@ __metadata:
   version: 2.0.0
   resolution: "@tufjs/canonical-json@npm:2.0.0"
   checksum: 10/cc719a1d0d0ae1aa1ba551a82c87dcbefac088e433c03a3d8a1d547ea721350e47dab4ab5b0fca40d5c7ab1f4882e72edc39c9eae15bf47c45c43bcb6ee39f4f
-  languageName: node
-  linkType: hard
-
-"@tufjs/models@npm:5.0.0":
-  version: 5.0.0
-  resolution: "@tufjs/models@npm:5.0.0"
-  dependencies:
-    "@tufjs/canonical-json": "npm:2.0.0"
-    minimatch: "npm:^10.2.1"
-  checksum: 10/94946c22b44d1f4c5d493270640af9fc7ad9868ec1450403d68829f9eee7da0626f307b6782e6688f35a8e28845f52f4c0941bb16e77712c353fb35952cfac27
   languageName: node
   linkType: hard
 
@@ -2030,13 +1977,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"argparse@npm:^2.0.1":
-  version: 2.0.1
-  resolution: "argparse@npm:2.0.1"
-  checksum: 10/18640244e641a417ec75a9bd38b0b2b6b95af5199aa241b131d4b2fb206f334d7ecc600bd194861610a5579084978bfcbb02baa399dbe442d56d0ae5e60dbaef
-  languageName: node
-  linkType: hard
-
 "argparse@npm:^3.0.3":
   version: 3.0.4
   resolution: "argparse@npm:3.0.4"
@@ -2062,7 +2002,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"async-retry@npm:^1.3.3":
+"async-retry@npm:1.3.3":
   version: 1.3.3
   resolution: "async-retry@npm:1.3.3"
   dependencies:
@@ -2576,10 +2516,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"csv-parse@npm:^7.0.3":
+"csv-parse@npm:7.0.3":
   version: 7.0.3
   resolution: "csv-parse@npm:7.0.3"
   checksum: 10/98d80273b47603cbf754f4b75e7ea769ea63eb83fa18e4c92061e64b3575694eb98151100ddbb907670e7210ef7eac594ef850ecd3f23119062eeb8d9a2e2684
+  languageName: node
+  linkType: hard
+
+"csv-stringify@npm:6.9.0":
+  version: 6.9.0
+  resolution: "csv-stringify@npm:6.9.0"
+  checksum: 10/af8bb8999ee023183fcec2b95693cb7fda90466e1961509936eda55886963e4e01ce9109fce7e22da4c2c42ebdaf8bcddf178974c5508e8e2ea12fe42670e524
   languageName: node
   linkType: hard
 
@@ -2643,7 +2590,7 @@ __metadata:
   dependencies:
     "@actions/core": "npm:3.0.1"
     "@actions/exec": "npm:3.0.0"
-    "@docker/actions-toolkit": "npm:0.106.0"
+    "@docker/actions-toolkit": "npm:0.111.0"
     esbuild: "npm:0.28.2"
     generate-license-file: "npm:4.2.5"
   languageName: unknown
@@ -2654,7 +2601,7 @@ __metadata:
   resolution: "docker-buildx-bake@workspace:."
   dependencies:
     "@actions/core": "npm:3.0.1"
-    "@docker/actions-toolkit": "npm:0.106.0"
+    "@docker/actions-toolkit": "npm:0.111.0"
     "@eslint/js": "npm:10.0.1"
     "@types/node": "npm:24.19.5"
     "@typescript-eslint/eslint-plugin": "npm:8.75.0"
@@ -3277,7 +3224,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gunzip-maybe@npm:^1.4.2":
+"gunzip-maybe@npm:1.4.2":
   version: 1.4.2
   resolution: "gunzip-maybe@npm:1.4.2"
   dependencies:
@@ -3293,7 +3240,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"handlebars@npm:4.7.10, handlebars@npm:^4.7.10":
+"handlebars@npm:4.7.10":
   version: 4.7.10
   resolution: "handlebars@npm:4.7.10"
   dependencies:
@@ -3327,7 +3274,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"he@npm:^2.0.0":
+"he@npm:2.0.0":
   version: 2.0.0
   resolution: "he@npm:2.0.0"
   bin:
@@ -3624,7 +3571,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-yaml@npm:^5.4.1":
+"js-yaml@npm:5.6.0, js-yaml@npm:^5.4.1":
   version: 5.6.0
   resolution: "js-yaml@npm:5.6.0"
   dependencies:
@@ -3632,17 +3579,6 @@ __metadata:
   bin:
     js-yaml: bin/js-yaml.mjs
   checksum: 10/0bbf8ba6010b3e9c0ab78ce13894487c5c8998d6ce3374e5e76d2d3a80f6f8cf994089eee57ba8646b266d093a0b09d0b6993538b3f0f08f8894c8c9b65319df
-  languageName: node
-  linkType: hard
-
-"js-yaml@npm:^5.4.3":
-  version: 5.4.3
-  resolution: "js-yaml@npm:5.4.3"
-  dependencies:
-    argparse: "npm:^2.0.1"
-  bin:
-    js-yaml: bin/js-yaml.mjs
-  checksum: 10/2409d1238efddc29ab62ddb26d70bc7f2e8b58b84eb8d41d09d50fab86f8670aa2fec5dc6c99ef71939acab5d7c0b3526f96bdd0055042aa0136cca749b20afc
   languageName: node
   linkType: hard
 
@@ -3725,7 +3661,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jwt-decode@npm:^4.0.0":
+"jwt-decode@npm:4.0.0, jwt-decode@npm:^4.0.0":
   version: 4.0.0
   resolution: "jwt-decode@npm:4.0.0"
   checksum: 10/87b569e4a9a0067fb0d592bcf3b2ac3e638e49beee28620eeb07bef1b4470f4077dea68c15d191dd68e076846c3af8394be3bcaecffedc6e97433b221fdbbcf3
@@ -3995,7 +3931,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^10.0.3, minimatch@npm:^10.2.1":
+"minimatch@npm:^10.0.3":
   version: 10.2.5
   resolution: "minimatch@npm:10.2.5"
   dependencies:
@@ -4958,6 +4894,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"semver@npm:7.8.6":
+  version: 7.8.6
+  resolution: "semver@npm:7.8.6"
+  bin:
+    semver: bin/semver.js
+  checksum: 10/76fd62a781a9c58464e4d4b1b9c99c404063d8133fff8a0753e66b1bd826bfb720d843664e7ab1268c0fb7134d04df9f3b8788eb2f1000c509648e0eeac03921
+  languageName: node
+  linkType: hard
+
 "semver@npm:^7.1.1, semver@npm:^7.3.7, semver@npm:^7.5.3":
   version: 7.7.4
   resolution: "semver@npm:7.7.4"
@@ -5313,6 +5258,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"tar-stream@npm:3.3.0":
+  version: 3.3.0
+  resolution: "tar-stream@npm:3.3.0"
+  dependencies:
+    b4a: "npm:^1.9.0"
+    bare-fs: "npm:^4.8.2"
+    fast-fifo: "npm:^1.3.2"
+    streamx: "npm:^2.28.1"
+  checksum: 10/944a0a5abe75c07e7ea476e2cd72dc874b264cef2009dc13c9b5f79dc05bee3db3a1da9f58ebf1637a2e08e21600a38c5e1af53e2207dbe208df81c9086ca428
+  languageName: node
+  linkType: hard
+
 "tar-stream@npm:^3.0.0":
   version: 3.1.7
   resolution: "tar-stream@npm:3.1.7"
@@ -5321,18 +5278,6 @@ __metadata:
     fast-fifo: "npm:^1.2.0"
     streamx: "npm:^2.15.0"
   checksum: 10/b21a82705a72792544697c410451a4846af1f744176feb0ff11a7c3dd0896961552e3def5e1c9a6bbee4f0ae298b8252a1f4c9381e9f991553b9e4847976f05c
-  languageName: node
-  linkType: hard
-
-"tar-stream@npm:^3.2.2":
-  version: 3.2.2
-  resolution: "tar-stream@npm:3.2.2"
-  dependencies:
-    b4a: "npm:^1.9.0"
-    bare-fs: "npm:^4.8.2"
-    fast-fifo: "npm:^1.3.2"
-    streamx: "npm:^2.28.1"
-  checksum: 10/9fdb4bf39adc37dcb42fdd458c79075930b98e3bd2ec5165365c936100eb4f40b149e5135cb6eb8f8f37a89e9df1ebd096fb6ce08fc06ba7d4e2d98438a37718
   languageName: node
   linkType: hard
 
@@ -5449,7 +5394,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tmp@npm:^0.2.7":
+"tmp@npm:0.2.7":
   version: 0.2.7
   resolution: "tmp@npm:0.2.7"
   checksum: 10/0a3bc90beb0c6275273c3475fb57e466eaab1c9c4a101d029ff62b18146ce136e7f75d09de34863d9f2c2a492751402508f9e028bc98eb34a1416195d4b15619
@@ -5490,17 +5435,6 @@ __metadata:
   version: 2.8.1
   resolution: "tslib@npm:2.8.1"
   checksum: 10/3e2e043d5c2316461cb54e5c7fe02c30ef6dccb3384717ca22ae5c6b5bc95232a6241df19c622d9c73b809bea33b187f6dbc73030963e29950c2141bc32a79f7
-  languageName: node
-  linkType: hard
-
-"tuf-js@npm:^6.0.0":
-  version: 6.0.0
-  resolution: "tuf-js@npm:6.0.0"
-  dependencies:
-    "@gar/promise-retry": "npm:^1.0.3"
-    "@tufjs/models": "npm:5.0.0"
-    debug: "npm:^4.4.3"
-  checksum: 10/e18e528bb5b848c80ad15b5eb23cf5ff5de65867a8ebe5a97ecb71b4d8c0568251d6f14db05f54b8bf3955d6febf3d3846a4d094953aa59eb4dae9a21905d904
   languageName: node
   linkType: hard
 
