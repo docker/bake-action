@@ -2334,6 +2334,7 @@ software or this license, under any kind of legal claim.***
 The following npm packages may be included in this product:
 
  - @sigstore/verify@4.1.5
+ - docker-buildx-bake-get-changes@unknown
  - docker-buildx-bake-matrix@unknown
 
 These packages each contain the following license:
