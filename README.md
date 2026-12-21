@@ -255,9 +255,19 @@ The following outputs are available
 | Name                                 | Type   | Default | Description                                                                                                                                                                                                                                                        |
 |--------------------------------------|--------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `DOCKER_BUILD_CHECKS_ANNOTATIONS`    | Bool   | `true`  | If `false`, GitHub annotations are not generated for [build checks](https://docs.docker.com/build/checks/)                                                                                                                                                         |
+| `DOCKER_BUILD_CHECKS_DIFF`           | String |         | Path to a Git patch limiting build check annotations to added lines within each patched Dockerfile. |
 | `DOCKER_BUILD_SUMMARY`               | Bool   | `true`  | If `false`, [build summary](https://docs.docker.com/build/ci/github-actions/build-summary/) generation is disabled                                                                                                                                                 |
 | `DOCKER_BUILD_RECORD_UPLOAD`         | Bool   | `true`  | If `false`, build record upload as [GitHub artifact](https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts) is disabled                                                                                                            |
 | `DOCKER_BUILD_RECORD_RETENTION_DAYS` | Number |         | Duration after which build record artifact will expire in days. Defaults to repository/org [retention settings](https://docs.github.com/en/actions/learn-github-actions/usage-limits-billing-and-administration#artifact-and-log-retention-policy) if unset or `0` |
+
+To scope annotations across multiple Bake targets, prepare a patch before Bake
+with the base commit available locally. For example, run
+`git diff --no-color --no-ext-diff "$BASE_SHA" HEAD -- api/Dockerfile web/Dockerfile > "$RUNNER_TEMP/checks.diff"`
+and set `DOCKER_BUILD_CHECKS_DIFF` to `${{ runner.temp }}/checks.diff` for Bake.
+Use the same source as the build and standard unquoted `b/` destination paths.
+Each Dockerfile is matched separately. If a target has no patch rows or a
+check has no location, its annotations remain visible. Full logs and build
+results are unaffected.
 
 ## Subactions
 
