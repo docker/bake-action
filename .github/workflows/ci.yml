@@ -49,7 +49,7 @@ jobs:
           - release
     services:
       registry:
-        image: registry:3.1.4@sha256:478f5cb50b0be69cec368703677c25cfc92f69b47dc35ad0d79f797f461f00d2
+        image: registry:3.1.5@sha256:b16f50434f3fc0f545c4b340b166b0d80f229c027859729bff1407396d006586
         ports:
           - 5000:5000
     steps:
@@ -236,7 +236,7 @@ jobs:
             output: /tmp/bake-build
     services:
       registry:
-        image: registry:3.1.4@sha256:478f5cb50b0be69cec368703677c25cfc92f69b47dc35ad0d79f797f461f00d2
+        image: registry:3.1.5@sha256:b16f50434f3fc0f545c4b340b166b0d80f229c027859729bff1407396d006586
         ports:
           - 5000:5000
     steps:
@@ -290,7 +290,7 @@ jobs:
     runs-on: ubuntu-26.04
     services:
       registry:
-        image: registry:3.1.4@sha256:478f5cb50b0be69cec368703677c25cfc92f69b47dc35ad0d79f797f461f00d2
+        image: registry:3.1.5@sha256:b16f50434f3fc0f545c4b340b166b0d80f229c027859729bff1407396d006586
         ports:
           - 5000:5000
     steps:
@@ -311,7 +311,7 @@ jobs:
     runs-on: ubuntu-26.04
     services:
       registry:
-        image: registry:3.1.4@sha256:478f5cb50b0be69cec368703677c25cfc92f69b47dc35ad0d79f797f461f00d2
+        image: registry:3.1.5@sha256:b16f50434f3fc0f545c4b340b166b0d80f229c027859729bff1407396d006586
         ports:
           - 5000:5000
     steps:
@@ -500,7 +500,7 @@ jobs:
     runs-on: ubuntu-26.04
     services:
       registry:
-        image: registry:3.1.4@sha256:478f5cb50b0be69cec368703677c25cfc92f69b47dc35ad0d79f797f461f00d2
+        image: registry:3.1.5@sha256:b16f50434f3fc0f545c4b340b166b0d80f229c027859729bff1407396d006586
         ports:
           - 5000:5000
     steps:
@@ -543,7 +543,7 @@ jobs:
     runs-on: ubuntu-26.04
     services:
       registry:
-        image: registry:3.1.4@sha256:478f5cb50b0be69cec368703677c25cfc92f69b47dc35ad0d79f797f461f00d2
+        image: registry:3.1.5@sha256:b16f50434f3fc0f545c4b340b166b0d80f229c027859729bff1407396d006586
         ports:
           - 5000:5000
     steps:
